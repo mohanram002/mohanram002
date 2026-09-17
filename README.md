@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Welcome to My GitHub
+# 👋 Welcome to My GitHub profile
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=12,20,24,30&text=Mohan%20Ram&fontSize=60&fontColor=00F5FF&animation=twinkling&fontAlignY=38&desc=Machine%20Learning%20|%20Data%20Science%20|%20Python&descAlignY=58&descSize=18&descColor=7DF9FF"/>
 </div>
 
@@ -14,7 +14,7 @@ I am a software developer passionate about building clean, efficient code and ex
 
 ### 🚀 What I'm Up To
 
-*   🔭 **Current Focus:** Building a **Predictive Maintenance Project** and sharpening my end-to-end development skills.
+*   🔭 **Current Focus: **Building a** Predictive Maintenance Project** and sharpening my end-to-end development skills.
 *   🌱 **Learning:** Diving deeper into advanced **Machine Learning Theory** and **Functional Programming** paradigms.
 *   📈 **Passions:** Solving real-world problems using data-driven insights and predictive modeling.
 *   💬 **Ask Me About:** Python optimization, data structures, or strategic thinking.
@@ -54,7 +54,7 @@ I am a software developer passionate about building clean, efficient code and ex
   <tr>
   <td>
     <details open>
-      <summary><b>📊 Student Performance Index Prediction</b></summary>
+      <summary><b>📊Student Performance Index Prediction</b></summary>
       <br />
       <p>>A machine learning-based web application that predicts student performance using academic and personal attributes. The project combines data preprocessing, predictive modeling, evaluation, and an intuitive Flask interface to deliver accurate and real-time performance predictions</p>
       <p>
@@ -67,7 +67,7 @@ I am a software developer passionate about building clean, efficient code and ex
   <tr>
     <td>
       <details>
-        <summary><b>💰 Budget Visualizer</b></summary>
+        <summary><b>💰Budget Visualizer</b></summary>
         <br />
         <p>A personal finance web application that helps users track income and expenses through interactive charts and insightful analytics. It enables users to visualize spending patterns and manage budgets effectively.</p>
         <p>
