@@ -115,7 +115,7 @@ I am a software developer passionate about building clean, efficient code and ex
   <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
-### 🔧 Tools & Environments
+### 🔧 Tools    Environments
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
